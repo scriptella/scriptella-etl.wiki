@@ -1,4 +1,3 @@
-1. 1. 
 # Build
 Type `ant` to build scriptella.jar
 
@@ -11,9 +10,9 @@ Sometimes you may get JVM crashes during unit testing, like
 
 # Releasing
 1. Checkout into a separate folder
-1. Create custom.build.properties in the root folder and update as appropriate. dtddoc.dir/forrest.dir required to be set.
-1. Type ant dist to produce source/binary artifacts
-1. Type ant -f build-docs.xml site to generate site
-1. Type ant -f build-docs.xml site_postprocess to apply customization to site, like stats, ads etc.
+1. Create `custom.build.properties` in the root folder and update as appropriate. `dtddoc.dir`/`forrest.dir` required to be set.
+1. Type `ant dist` to produce source/binary artifacts
+1. Type `ant -f build-docs.xml site` to generate site
+1. Type `ant -f build-docs.xml site_postprocess` to apply customization to site, like stats, ads etc.
 
 TODO: Use maven release plugin.
