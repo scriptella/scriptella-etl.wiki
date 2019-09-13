@@ -16,3 +16,13 @@ Sometimes you may get JVM crashes during unit testing, like
 1. Type `ant -f build-docs.xml site_postprocess` to apply customization to site, like stats, ads etc.
 
 TODO: Use maven release plugin.
+
+# Install Forrest
+Follow [Installing Forrest](https://forrest.apache.org/docs_0_90/your-project.html#intro)
+
+Add env variables:
+```
+    export FORREST_HOME=/full/path/to/forrest
+      
+    PATH=$PATH:$FORREST_HOME/bin
+```
