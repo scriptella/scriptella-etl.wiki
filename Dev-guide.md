@@ -17,7 +17,8 @@ Sometimes you may get JVM crashes during unit testing, like
 
 TODO: Use maven release plugin.
 
-# Install Forrest
+# Forrest
+## Install
 Follow [Installing Forrest](https://forrest.apache.org/docs_0_90/your-project.html#intro)
 
 Add env variables:
@@ -26,3 +27,4 @@ Add env variables:
       
     PATH=$PATH:$FORREST_HOME/bin
 ```
+## Use
