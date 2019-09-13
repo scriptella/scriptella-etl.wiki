@@ -29,5 +29,6 @@ Add env variables:
     PATH=$PATH:$FORREST_HOME/bin
 ```
 Install DTDDoc. Both forrest and DTDDoc can be downloaded from Scriptella's Google Drive [scriptella-forrest-dependencies.zip](https://drive.google.com/file/d/1Wjc02bveBfLfaswh7vAgFvI7IY4RB6qD/view?usp=sharing).
+Forrest was combined from [2 tar files](http://forrest.apache.org/mirrors.cgi) - sources and dependencies.
 
 ## Use
