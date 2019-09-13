@@ -11,6 +11,7 @@ Sometimes you may get JVM crashes during unit testing, like
 # Releasing
 1. Checkout into a separate folder
 1. Create `custom.build.properties` in the root folder and update as appropriate. `dtddoc.dir`/`forrest.dir` required to be set.
+
 1. Type `ant dist` to produce source/binary artifacts
 1. Type `ant -f build-docs.xml site` to generate site
 1. Type `ant -f build-docs.xml site_postprocess` to apply customization to site, like stats, ads etc.
@@ -27,4 +28,6 @@ Add env variables:
       
     PATH=$PATH:$FORREST_HOME/bin
 ```
+Install DTDDoc. Both forrest and DTDDoc can be downloaded from Scriptella's Google Drive [scriptella-forrest-dependencies.zip](https://drive.google.com/file/d/1Wjc02bveBfLfaswh7vAgFvI7IY4RB6qD/view?usp=sharing).
+
 ## Use
